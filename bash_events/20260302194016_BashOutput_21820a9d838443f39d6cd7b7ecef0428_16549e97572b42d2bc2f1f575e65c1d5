@@ -1,0 +1,10 @@
+{
+  "id": "16549e97572b42d2bc2f1f575e65c1d5",
+  "timestamp": "2026-03-02T19:40:16.490971Z",
+  "command_id": "21820a9d838443f39d6cd7b7ecef0428",
+  "order": 0,
+  "exit_code": 1,
+  "stdout": null,
+  "stderr": "mkdir: cannot create directory \u2018/workspace/project\u2019: File exists\n",
+  "kind": "BashOutput"
+}

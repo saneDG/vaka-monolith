@@ -1,0 +1,8 @@
+{
+  "command": "mkdir -p .git/hooks && chmod +x .openhands/pre-commit.sh",
+  "cwd": "/workspace/project",
+  "timeout": 30,
+  "id": "598f7764b0574dd1a2526d18394a7602",
+  "timestamp": "2026-03-02T19:40:17.053977Z",
+  "kind": "BashCommand"
+}

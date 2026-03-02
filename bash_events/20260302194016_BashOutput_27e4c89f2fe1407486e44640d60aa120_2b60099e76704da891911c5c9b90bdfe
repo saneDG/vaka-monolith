@@ -1,0 +1,10 @@
+{
+  "id": "2b60099e76704da891911c5c9b90bdfe",
+  "timestamp": "2026-03-02T19:40:16.939464Z",
+  "command_id": "27e4c89f2fe1407486e44640d60aa120",
+  "order": 0,
+  "exit_code": 1,
+  "stdout": null,
+  "stderr": "chmod: cannot access '/workspace/project/.openhands/setup.sh': No such file or directory\n",
+  "kind": "BashOutput"
+}

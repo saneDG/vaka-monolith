@@ -1,0 +1,8 @@
+{
+  "command": "chmod +x /workspace/project/.openhands/setup.sh && source /workspace/project/.openhands/setup.sh",
+  "cwd": null,
+  "timeout": 600,
+  "id": "27e4c89f2fe1407486e44640d60aa120",
+  "timestamp": "2026-03-02T19:40:16.935015Z",
+  "kind": "BashCommand"
+}

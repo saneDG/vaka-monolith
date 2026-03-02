@@ -1,0 +1,8 @@
+{
+  "command": "git init && git config --global --add safe.directory /workspace/project",
+  "cwd": "/workspace/project",
+  "timeout": 30,
+  "id": "6e99c29b113948ac9f54168cef179f97",
+  "timestamp": "2026-03-02T19:40:16.814759Z",
+  "kind": "BashCommand"
+}
